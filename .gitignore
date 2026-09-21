@@ -1,0 +1,38 @@
+# Node
+node_modules/
+dist/
+coverage/
+.nyc_output/
+.npm/
+.pnpm-store/
+.yarn/
+*.tsbuildinfo
+*.tgz
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Local debug output
+debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / Editor
+.idea/
+.vscode/
+.vs/
+.fleet/
+.zed/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
