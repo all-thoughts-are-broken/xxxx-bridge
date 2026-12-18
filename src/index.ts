@@ -274,6 +274,11 @@ export interface RenderImageRequest {
 	aid: number
 	output_path: string
 	scale?: number
+	/**
+	 * 覆盖配置里的封面高斯模糊半径（逻辑像素）；0 = 不模糊。
+	 * 不传用配置的 cover_blur。只对 renderDetailImage 生效。
+	 */
+	cover_blur?: number
 }
 
 export interface RenderResult {
