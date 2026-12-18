@@ -166,6 +166,12 @@ export interface Config {
 	pdf_max_page_height?: number
 	pdf_layout?: 'single' | 'paged'
 	pdf_per_image_bookmark?: boolean
+	/** 评论图最多抓多少页评论（一页约 10 条）；3 = 旧版行为 */
+	comment_max_pages?: number
+	/** 详情卡封面的高斯模糊半径（逻辑像素）；0 = 不模糊 */
+	cover_blur?: number
+	/** 渲染前把繁体中文转成简体 */
+	simplify_chinese?: boolean
 	font_regular?: string
 	font_bold?: string
 	[key: string]: unknown
